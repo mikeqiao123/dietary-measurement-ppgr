@@ -1,0 +1,6 @@
+{
+  "model": "resnet50",
+  "epochs": 9,
+  "seed": 20260924,
+  "device": "cpu"
+}

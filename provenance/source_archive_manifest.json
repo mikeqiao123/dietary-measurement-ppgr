@@ -1,0 +1,77 @@
+[
+  {
+    "name": "CGMacros_PPGR_Seamless_Handoff_20261113 (1).zip",
+    "size_bytes": 25141156,
+    "sha256": "935bd67bf110d0c5fd1aed619672aff21b5b2d121475ba52219794829c20610f"
+  },
+  {
+    "name": "DFoodTJ_Shanghai_PPGR_Stage2_v0.1.zip",
+    "size_bytes": 240514,
+    "sha256": "6dcee2f9e3e5f19880ab216e738a9060309bac48c46af4b4cbd96afaa2f178e1"
+  },
+  {
+    "name": "DFoodTJ_Shanghai_PPGR_Stage3_v1.0.zip",
+    "size_bytes": 290930,
+    "sha256": "a83292aaba1a390ea671af6b5d8a6c0581fff224789cd58e0d6e4047980d11c1"
+  },
+  {
+    "name": "DFoodTJ_Shanghai_PPGR_Stage4_v1.0.zip",
+    "size_bytes": 1987651,
+    "sha256": "b8b555d59ee44aaf9c8e5c9f50df228d4e2ec9e0614b4023daba4bfbe2106800"
+  },
+  {
+    "name": "DFoodTJ_Shanghai_PPGR_Stage5_v1.0.zip",
+    "size_bytes": 3471143,
+    "sha256": "fa0c8a0b1f21e876ada6053d053c7c723e907e12ca321a532243dea7a15dd491"
+  },
+  {
+    "name": "MODEL_SELECTION_FROZEN.json",
+    "size_bytes": 294,
+    "sha256": "50b46d4f973de0d67d1f49b6fbbcbbb21d92105d19f5c52efce118a7e1690978"
+  },
+  {
+    "name": "PPGR_Dual_Cohort_Stage6_v0.1.zip",
+    "size_bytes": 133907,
+    "sha256": "57b3c161e220f5d3e9da65c0d5ce5fea8d81f5353e6320b523ad01924ca8477a"
+  },
+  {
+    "name": "PPGR_Dual_Cohort_Stage7_v1.0.zip",
+    "size_bytes": 3634246,
+    "sha256": "d8b52b4bb1c7cd027ccafcafd58be60091831bf0c776d8eec16ff5acf83e0554"
+  },
+  {
+    "name": "PPGR_Dual_Cohort_Stage8_v1.0.zip",
+    "size_bytes": 6997626,
+    "sha256": "98b589e2b42d6b3e5b7bea88a3c5489ef673d18bf17dcdb158a59ebd6da64745"
+  },
+  {
+    "name": "PPGR_Integrated_Working_Package_20261119(1).zip",
+    "size_bytes": 1178991,
+    "sha256": "99674a92688d350dbb0ea51bc876d097f16b364a54dd4463e0bed93a70d2db75"
+  },
+  {
+    "name": "PPGR_Manuscript_V7_Language_Polished_20261208.docx",
+    "size_bytes": 2183821,
+    "sha256": "e2a3a7c768985dedcbf95b9217bf0906bd72c16afd931202c91dbe9a0768d94c"
+  },
+  {
+    "name": "PPGR_Supplementary_Information_v3_20261208.docx",
+    "size_bytes": 1949272,
+    "sha256": "595ab8d41c8415ded7710e00d112ff10131662acc9c0a13445fa1004fde4a599"
+  },
+  {
+    "name": "PPGR_main_figures_v4.zip",
+    "size_bytes": 4089659,
+    "sha256": "5317bbb848c452cef3a19d03c8f3ae9cd3ecaeab6dddb3dbf709f3473d576e51"
+  },
+  {
+    "name": "StageX(1).zip",
+    "size_bytes": 1883524,
+    "sha256": "fc2c8980f9f56bf80678a85fffa5d5dec2366cecdd96c0968977b8706eb6c03c"
+  },
+  {
+    "name": "final_run.json",
+    "size_bytes": 84,
+    "sha256": "555ac1824b5612538b903c142499f009a05bfc082991f3975783a3f3dc09a708"
+  }
+]

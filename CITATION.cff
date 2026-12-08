@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Author-approved citation metadata and a repository DOI will be added at formal release. Cite the accompanying manuscript by its final bibliographic record."
+title: "Nutritional accuracy and predictive utility of image-based dietary assessment for postprandial glucose prediction"
+type: software
+version: "2026.12.08-rc1"
+date-released: "2026-12-08"
+authors:
+  - name: "PPGR project contributors"

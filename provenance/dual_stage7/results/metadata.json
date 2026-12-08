@@ -1,0 +1,26 @@
+{
+  "n_meals": 1378,
+  "n_participants": 45,
+  "n_outer_folds": 5,
+  "n_draws": 20,
+  "n_bootstrap": 5000,
+  "neighbor_count": 20,
+  "rmse_definition": "sqrt(mean over meals and draws of squared prediction errors)",
+  "historical_ref_rmse": 2389.2443822698187,
+  "refit_ref_rmse": 2388.088896312065,
+  "refit_actual_image_rmse": 2765.270525968795,
+  "historical_vs_refit_prediction_rmse": 30.1212714649503,
+  "historical_predictions_exact": false,
+  "software": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "input_hashes": {
+    "image_nutrition_predictions_1378.csv": "dca7754faaf47a93ee38152ce74a33348829b58025d3b9bc0474a67c735fed9d",
+    "FROZEN_OUTER_FOLD_ASSIGNMENT.csv": "c26d9c554dadea564a418d1842ce1ca433f1ce8a4b9cf39fec46fa7dca56f90c",
+    "inner_cv_selected_hyperparameters.csv": "9101072594bd578785fb9325c39d2224c489efce2ab760f8623d65da8abbd99f",
+    "stage1C_paired_OOF_predictions_1378.csv": "45db7ef17a4ad85b420dc8401b90c303ed972d5e266dad1b32d6cc8a4afa7697"
+  }
+}

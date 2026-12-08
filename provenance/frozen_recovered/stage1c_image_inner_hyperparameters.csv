@@ -1,0 +1,11 @@
+outer_fold,model,inner_best_RMSE,best_params_json
+1,rf_context_plus_image,2525.1100339733453,"{""model__max_features"": 0.5, ""model__min_samples_leaf"": 5}"
+1,ridge_context_plus_image,2593.250103994888,"{""model__alpha"": 100.0}"
+2,rf_context_plus_image,2655.614599156322,"{""model__max_features"": 0.5, ""model__min_samples_leaf"": 10}"
+2,ridge_context_plus_image,2632.808815152258,"{""model__alpha"": 100.0}"
+3,rf_context_plus_image,2523.903645689484,"{""model__max_features"": 0.5, ""model__min_samples_leaf"": 10}"
+3,ridge_context_plus_image,2666.620013355247,"{""model__alpha"": 100.0}"
+4,rf_context_plus_image,2557.689511273801,"{""model__max_features"": 0.5, ""model__min_samples_leaf"": 10}"
+4,ridge_context_plus_image,2557.724957771333,"{""model__alpha"": 100.0}"
+5,rf_context_plus_image,2347.1186140493983,"{""model__max_features"": 0.5, ""model__min_samples_leaf"": 5}"
+5,ridge_context_plus_image,2505.831777879086,"{""model__alpha"": 100.0}"

@@ -1,0 +1,5 @@
+Release candidate licensing notice
+
+This repository preserves project analysis code and research documents. No blanket open-source or data licence is asserted in this release candidate. Until the copyright holders choose and approve a code licence, standard copyright applies. Source datasets, third-party pretrained weights, manuscripts and figures retain their respective rights and terms.
+
+Making a repository publicly readable does not, by itself, grant an open-source licence or permission to redistribute source health data. See THIRD_PARTY_NOTICES.md and docs/DATA_ACCESS.md. A final code licence should be added by the project rights holders before a formal open-source release.

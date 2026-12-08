@@ -1,0 +1,3 @@
+condition,n,RMSE,official_RMSE,max_abs_difference,n_above_tolerance,tolerance,passed
+logged,1378,2388.088896312065,2389.2443822698187,228.01436934523917,1332,1e-08,False
+actual_retrained,1378,2540.9531221727425,2541.189769959994,52.71225554098692,1164,1e-08,False

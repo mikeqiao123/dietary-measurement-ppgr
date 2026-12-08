@@ -1,0 +1,1 @@
+{"status": "failed", "exception_type": "RuntimeError", "message": "BASELINE GATE FAILED: no residual simulation was run. Return the output ZIP for review. Use the verified opencv environment; do not change seeds to force a match."}

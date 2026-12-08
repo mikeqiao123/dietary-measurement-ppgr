@@ -1,0 +1,36 @@
+{
+  "stage": "AC_RF400_ResNet50_protocol_correction",
+  "reps": 20,
+  "k": 20,
+  "trees": 400,
+  "model_seed": 20260927,
+  "MC_seed": 20261112,
+  "gate_tolerance": 1e-08,
+  "bootstrap_replicates": 3000,
+  "environment": {
+    "python": "3.11.16 | packaged by conda-forge | (main, Sep  2 2026, 23:31:17) [MSC v.1944 64 bit (AMD64)]",
+    "sklearn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.17.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "hashes": {
+    "inputs\\frozen_outer_fold_assignment.csv": "80b806e95e38cd885cdf1c2fabd13fc1a0ddd724ac9aaff02f7604f2f6d717f5",
+    "inputs\\image_nutrition_predictions_1378.csv": "dca7754faaf47a93ee38152ce74a33348829b58025d3b9bc0474a67c735fed9d",
+    "inputs\\primary_modeling_master.csv": "22c3f3dbdad3c0712438b64d46a1a21db78403166564ee97e4c4466189acf56e",
+    "inputs\\stage1a_logged_inner_hyperparameters.csv": "d8d5a166fc84197eb5559302eea9c738b11a763af64c140369172325cddd6134",
+    "inputs\\stage1c_image_inner_hyperparameters.csv": "3732767491a8ff1a78f78d321b894f853775f06feef05ebfce7f25b3f941c325",
+    "inputs\\stage1c_original_oof_predictions.csv": "ede3df372c8e5a1e548b458ce555fdbaaa242e92521ca285920dca57f4153132",
+    "original_scripts\\CGMacros_Stage1A_Logged_Nutrition_PPGR_Benchmark.py": "667288010de9cf7b5937160058f0d306b9fd0b82b73e6f477407f064e258b264",
+    "original_scripts\\CGMacros_Stage1C_Logged_vs_Image_PPGR_Primary.py": "bdce357af002a0dbb4b321c52ddba8dff0989febe0492e86e3d4f83f6150808f",
+    "original_scripts\\StageAC_legacy_reference.py": "300fcd3dd11adc41c15165f21e0a8c4e7bf03cb89f2cc79a11a3dfeae10d0f2c",
+    "run_ac_rf400.py": "4b87165596134cc1711c79262c4c530c463079eaf0f4f6ec2f28b6911db4787f"
+  },
+  "scope": "ResNet50 only; original saved fold hyperparameters; no retuning or AG selection",
+  "reference": "Observed image-minus-logged discrepancies; not weighed intake errors",
+  "inference": "Meal-weighted OOF RMSE; participant cluster bootstrap conditional on fitted OOF models; no refit uncertainty; no equivalence claim",
+  "deployability": "Retrospective diagnosis: neighbour distances require target logged nutrients"
+}

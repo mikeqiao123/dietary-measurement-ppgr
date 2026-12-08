@@ -1,0 +1,52 @@
+{
+  "input_sha256": {
+    "CGMacros_PPGR_Seamless_Handoff_20261113 (1).zip": "935bd67bf110d0c5fd1aed619672aff21b5b2d121475ba52219794829c20610f",
+    "DFoodTJ_Shanghai_PPGR_Stage5_v1.0.zip": "fa0c8a0b1f21e876ada6053d053c7c723e907e12ca321a532243dea7a15dd491"
+  },
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "seed": 20260927,
+  "bootstrap": 5000,
+  "source_cv": "five grouped folds, calibration nested inside source folds, crossfit source training, full-source frozen target application",
+  "rf_grid": [
+    [
+      2,
+      0.5
+    ],
+    [
+      2,
+      1.0
+    ],
+    [
+      5,
+      0.5
+    ],
+    [
+      5,
+      1.0
+    ],
+    [
+      10,
+      0.5
+    ],
+    [
+      10,
+      1.0
+    ]
+  ],
+  "rf_trees": 400,
+  "ridge_grid": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "nutrient_alpha": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ]
+}

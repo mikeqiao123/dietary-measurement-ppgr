@@ -1,0 +1,51 @@
+{
+  "input_sha256": "3a2d966e6cdf21db9145c01faf069fffc6942bbdf7278caf9f9911a4b776ad43",
+  "fold_sha256": "a0efcce0ab6f14d10901ca87eec6ec1adb4008bde60025c205a7869cfaf7e5bd",
+  "clinical_pickle_sha256": "2367312c3816bee3f570fb8bc5b8fe3ce69bb21ab92e90883d73cb16baed61ce",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "xgboost": "3.1.3",
+  "ridge_grid": [
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "xgb_grid": [
+    [
+      1,
+      100,
+      0.05
+    ],
+    [
+      1,
+      200,
+      0.025
+    ],
+    [
+      2,
+      100,
+      0.05
+    ],
+    [
+      2,
+      200,
+      0.025
+    ],
+    [
+      3,
+      100,
+      0.05
+    ],
+    [
+      3,
+      200,
+      0.025
+    ]
+  ],
+  "bootstrap_seed": 20261207,
+  "bootstrap_draws": 5000
+}

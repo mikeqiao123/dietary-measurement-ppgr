@@ -1,0 +1,62 @@
+[
+  {
+    "file": "CGMacros_Stage1A_Logged_Nutrition_PPGR_Benchmark.py",
+    "expected_sha256": "667288010de9cf7b5937160058f0d306b9fd0b82b73e6f477407f064e258b264",
+    "recovered_sha256": "667288010de9cf7b5937160058f0d306b9fd0b82b73e6f477407f064e258b264",
+    "exact_original_hash_match": true
+  },
+  {
+    "file": "pairwise_contrasts.csv",
+    "expected_sha256": null,
+    "recovered_sha256": "2060dd309c2f2853c513ab7fb100587c5971bac3fbeb3448d5f0f8a7bc24b278",
+    "exact_original_hash_match": null
+  },
+  {
+    "file": "StageAC_legacy_reference.py",
+    "expected_sha256": "300fcd3dd11adc41c15165f21e0a8c4e7bf03cb89f2cc79a11a3dfeae10d0f2c",
+    "recovered_sha256": "300fcd3dd11adc41c15165f21e0a8c4e7bf03cb89f2cc79a11a3dfeae10d0f2c",
+    "exact_original_hash_match": true
+  },
+  {
+    "file": "run_ac_rf400.py",
+    "expected_sha256": "4b87165596134cc1711c79262c4c530c463079eaf0f4f6ec2f28b6911db4787f",
+    "recovered_sha256": "4b87165596134cc1711c79262c4c530c463079eaf0f4f6ec2f28b6911db4787f",
+    "exact_original_hash_match": true
+  },
+  {
+    "file": "stage1a_logged_inner_hyperparameters.csv",
+    "expected_sha256": "d8d5a166fc84197eb5559302eea9c738b11a763af64c140369172325cddd6134",
+    "recovered_sha256": "d8d5a166fc84197eb5559302eea9c738b11a763af64c140369172325cddd6134",
+    "exact_original_hash_match": true
+  },
+  {
+    "file": "stage1c_image_inner_hyperparameters.csv",
+    "expected_sha256": "3732767491a8ff1a78f78d321b894f853775f06feef05ebfce7f25b3f941c325",
+    "recovered_sha256": "3732767491a8ff1a78f78d321b894f853775f06feef05ebfce7f25b3f941c325",
+    "exact_original_hash_match": true
+  },
+  {
+    "file": "CGMacros_Stage1C_Logged_vs_Image_PPGR_Primary.py",
+    "expected_sha256": "bdce357af002a0dbb4b321c52ddba8dff0989febe0492e86e3d4f83f6150808f",
+    "recovered_sha256": "bdce357af002a0dbb4b321c52ddba8dff0989febe0492e86e3d4f83f6150808f",
+    "exact_original_hash_match": true
+  },
+  {
+    "file": "KNOWN_LIMITS_CN.md",
+    "expected_sha256": null,
+    "recovered_sha256": "0c8358fd57672b406c744e7018b928e798191d01271bd90b9dbc5daa2801d1af",
+    "exact_original_hash_match": null
+  },
+  {
+    "file": "run_manifest.json",
+    "expected_sha256": null,
+    "recovered_sha256": "e74b71ff7a7335b94a4800cd585a553ee328fb95f7a8e4b96234cdc379eeea34",
+    "exact_original_hash_match": null
+  },
+  {
+    "file": "metrics.csv",
+    "expected_sha256": null,
+    "recovered_sha256": "8e2f054a19335113dc108fd99037936fa6da192f206183fbcbb741398827769b",
+    "exact_original_hash_match": null
+  }
+]

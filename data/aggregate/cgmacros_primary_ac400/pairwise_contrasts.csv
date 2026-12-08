@@ -1,0 +1,7 @@
+condition_A,condition_B,delta_RMSE_A_minus_B,CI_low,CI_high
+conditional_joint_frozen,actual_frozen,-1.3605492732472158,-23.089328798146777,21.122205504443397
+conditional_joint_retrained,actual_retrained,-17.577738540833252,-36.39833638274648,1.957819159266913
+conditional_joint_frozen,unconditional_joint_frozen,146.8468256840174,101.78022593812547,188.73498907225627
+conditional_joint_frozen,centered_conditional_joint_frozen,59.86675759211994,5.419031542316388,105.95392318183951
+conditional_joint_frozen,conditional_marginal_independent_frozen,3.0124572875261038,-4.719611718037071,10.932861176824225
+

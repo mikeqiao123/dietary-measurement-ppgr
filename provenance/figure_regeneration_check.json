@@ -1,0 +1,9 @@
+{
+  "full_retained_source_rows_checked": 2020,
+  "full_source_values_match": true,
+  "public_summary_rows": 316,
+  "excluded_public_rows": 1704,
+  "reason": "Figure 1c contains individual-meal nutritional display values; original source table remains in the private source archive.",
+  "figures_1_through_4_generated": true,
+  "agreement_figure_generated": true
+}

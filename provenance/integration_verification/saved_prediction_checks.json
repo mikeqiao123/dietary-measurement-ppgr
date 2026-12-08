@@ -1,0 +1,181 @@
+[
+  {
+    "check": "rf_context",
+    "value": 2593.3912292208374,
+    "expected": 2593.39,
+    "tolerance": 0.0051,
+    "passed": true
+  },
+  {
+    "check": "rf_context_plus_logged",
+    "value": 2389.2443822698187,
+    "expected": 2389.24,
+    "tolerance": 0.0051,
+    "passed": true
+  },
+  {
+    "check": "rf_context_plus_image",
+    "value": 2541.189769959994,
+    "expected": 2541.19,
+    "tolerance": 0.0051,
+    "passed": true
+  },
+  {
+    "check": "recalibration",
+    "value": 2563.3182923030986,
+    "expected": 2563.32,
+    "tolerance": 0.0051,
+    "passed": true
+  },
+  {
+    "check": "probe",
+    "value": 2502.4775326581553,
+    "expected": 2502.48,
+    "tolerance": 0.0051,
+    "passed": true
+  },
+  {
+    "check": "equal_absolute_nutrient_errors_across_signs",
+    "passed": true
+  },
+  {
+    "check": "sign_negative",
+    "value": 2723.9534240397525,
+    "expected": 2723.9534240397525,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "sign_original_sign",
+    "value": 2739.662828403192,
+    "expected": 2739.662828403192,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "sign_positive",
+    "value": 2465.8634820587067,
+    "expected": 2465.8634820587063,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "sign_random_sign",
+    "value": 2589.7691969281846,
+    "expected": 2589.769196928185,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "CGMacros_to_Shanghai_RF_M0_context",
+    "value": 3037.2745374609867,
+    "expected": 3037.2745374609867,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "CGMacros_to_Shanghai_RF_M1_reference",
+    "value": 2947.8328522537618,
+    "expected": 2947.8328522537618,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "CGMacros_to_Shanghai_RF_M2_image_raw",
+    "value": 3009.388255480462,
+    "expected": 3009.388255480462,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "CGMacros_to_Shanghai_RF_M3_image_ridge",
+    "value": 3014.1439095640826,
+    "expected": 3014.1439095640826,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "CGMacros_to_Shanghai_Ridge_M0_context",
+    "value": 7480.865634727664,
+    "expected": 7480.865634727664,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "CGMacros_to_Shanghai_Ridge_M1_reference",
+    "value": 7128.5802629095115,
+    "expected": 7128.580262909511,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "CGMacros_to_Shanghai_Ridge_M2_image_raw",
+    "value": 6733.627188226143,
+    "expected": 6733.627188226143,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "CGMacros_to_Shanghai_Ridge_M3_image_ridge",
+    "value": 6678.461008420961,
+    "expected": 6678.461008420961,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "Shanghai_to_CGMacros_RF_M0_context",
+    "value": 3107.274202613054,
+    "expected": 3107.274202613054,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "Shanghai_to_CGMacros_RF_M1_reference",
+    "value": 2994.340209069621,
+    "expected": 2994.340209069621,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "Shanghai_to_CGMacros_RF_M2_image_raw",
+    "value": 3186.732478951118,
+    "expected": 3186.7324789511185,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "Shanghai_to_CGMacros_RF_M3_image_ridge",
+    "value": 3083.500418291164,
+    "expected": 3083.500418291164,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "Shanghai_to_CGMacros_Ridge_M0_context",
+    "value": 3227.648309058625,
+    "expected": 3227.648309058625,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "Shanghai_to_CGMacros_Ridge_M1_reference",
+    "value": 3187.9608879429456,
+    "expected": 3187.9608879429456,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "Shanghai_to_CGMacros_Ridge_M2_image_raw",
+    "value": 3189.8264537238124,
+    "expected": 3189.8264537238124,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  {
+    "check": "Shanghai_to_CGMacros_Ridge_M3_image_ridge",
+    "value": 3184.6713081659677,
+    "expected": 3184.671308165968,
+    "tolerance": 1e-07,
+    "passed": true
+  }
+]

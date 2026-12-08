@@ -1,0 +1,12 @@
+{
+  "n": 326,
+  "patients": 42,
+  "repetitions": 20,
+  "k": 20,
+  "seed": 20261112,
+  "bootstrap": 5000,
+  "input_sha256": "3a2d966e6cdf21db9145c01faf069fffc6942bbdf7278caf9f9911a4b776ad43",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "python": "3.13.5"
+}

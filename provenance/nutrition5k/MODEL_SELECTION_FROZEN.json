@@ -1,0 +1,8 @@
+{
+  "selected_model": "resnet50",
+  "selected_epoch": 9,
+  "resnet50_val_carb_rmse": 9.122181496301465,
+  "efficientnet_b0_val_carb_rmse": 9.620569175330752,
+  "relative_difference": 0.05463470324848892,
+  "reason": "Lower validation carbohydrate RMSE under the frozen selection rule."
+}

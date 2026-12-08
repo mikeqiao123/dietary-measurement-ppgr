@@ -1,0 +1,13 @@
+cohort,participants,meals,model,rmse,source,status
+CGMacros,45,1378,Context,2593.39,11-19 frozen manuscript,reported
+CGMacros,45,1378,Reference,2389.24,11-19 frozen manuscript,reported
+CGMacros,45,1378,Raw ResNet50,2541.19,11-19 frozen manuscript,reported
+CGMacros,45,1378,Output calibration,2563.32,11-19 frozen manuscript,reported
+CGMacros,45,1378,CalorieK,2527.38,11-19 frozen manuscript,reported
+CGMacros,45,1378,Linear probe,2502.48,11-19 frozen manuscript,reported
+Shanghai,42,326,Context,2882.781670553834,Stage3 ppgr_metrics.csv,reported
+Shanghai,42,326,Reference,2914.547766036468,Stage3 ppgr_metrics.csv,reported
+Shanghai,42,326,Raw ResNet50,2912.321847111141,Stage3 ppgr_metrics.csv,reported
+Shanghai,42,326,Output calibration,2889.2244724366924,Stage3 ppgr_metrics.csv,reported
+Shanghai,42,326,CalorieK,,Stage3 ppgr_metrics.csv,not evaluated
+Shanghai,42,326,Linear probe,,Stage3 ppgr_metrics.csv,not evaluated

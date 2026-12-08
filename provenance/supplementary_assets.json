@@ -1,0 +1,14 @@
+[
+  {
+    "source": "PPGR_Supplementary_Information_v3_20261208.docx",
+    "tables": 10,
+    "embedded_images": [
+      "figures/supplementary_embedded/image1.png",
+      "figures/supplementary_embedded/image2.png",
+      "figures/supplementary_embedded/image3.png",
+      "figures/supplementary_embedded/image4.png",
+      "figures/supplementary_embedded/image5.png"
+    ],
+    "notice": "Extracted media names do not imply figure numbering; use original DOCX for mapping."
+  }
+]

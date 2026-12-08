@@ -1,0 +1,6 @@
+torch
+torchvision
+transformers
+huggingface_hub
+pillow
+# Historical image-runtime package versions were not fully retained.
